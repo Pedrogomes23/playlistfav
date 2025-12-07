@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sua Playlist</title>
+    <Link rel="stylesheet" type="text/css" href="intex.css">
+    <link rel="shortcut icon" type="imagex/png" href="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/ITunes_12.2_logo.png/250px-ITunes_12.2_logo.png "> 
+</head>
+<body>
+    <div class="conteiner">
+        <h1>Sua Playlist</h1>
+        <h2>tava sem fazer nada e quis ver se sabia fazer ainda, espero q goste❤️❤️</h2>
+
+        <div class="image-gallery">
+            <div class="imagem-item">
+                <img src="ori.jpg" alt="Oriente" title="O Vagabundo e a Dama">
+                <p class="image-name">O Vagabundo e a Dama</p>
+                <audio autoplay="autoplay" controls="controls">
+                    <source src="Oriente - O Vagabundo e a Dama (Clipe Oficial).mp3" type="audio/mp3" />
+                </audio>
+            </div>
+            <div class="imagem-item">
+                <img src="pes.jpg" alt="Delacruz" title="Pés no chão">
+                <p class="image-name">Pés no chão</p>
+                 <audio autoplay="autoplay" controls="controls">
+                    <source src="Pés no chão.mp3" type="audio/mp3" />
+                </audio>
+            </div>
+            <div class="imagem-item">
+                <img src="carol.jpg" alt="Carol Biazin" title="Conversei Com Deus">
+                <p class="image-name">Conversei Com Deus</p>
+                <audio autoplay="autoplay" controls="controls">
+                    <source src="Conversei Com Deus.mp3" type="audio/mp3" />
+                </audio>
+            </div>
+            <div class="imagem-item">
+                <img src="duq.jpg" alt="Duquesa" title="Big D">
+                <p class="image-name">Big D</p>
+                <audio autoplay="autoplay" controls="controls">
+                    <source src="Duquesa - Big D (Official Visual).mp3" type="audio/mp3" />
+                </audio>
+            </div>
+        </div>
+
+    </div> 
+
+        <script>
+        const audios = document.querySelectorAll("audio");
+
+        audios.forEach(audio => {
+            audio.addEventListener("play", () => {
+                audios.forEach(otherAudio => {
+                    if (otherAudio !== audio) {
+                        otherAudio.pause();
+                        otherAudio.currentTime = 0;
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
